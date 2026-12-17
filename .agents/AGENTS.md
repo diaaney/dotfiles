@@ -55,6 +55,13 @@ Commit messages must always be written in **English** and in **all lowercase**.
 - Create new commits instead of amending already published commits.
 - Prefer staging specific files over `git add -A`.
 
+## Semantic Versioning
+
+- For versioned projects, use `MAJOR.MINOR.PATCH` (SemVer) and bump the version in every commit that changes the project. Keep every version declaration and lockfile in sync.
+- Bump `MAJOR` for incompatible changes, `MINOR` for backward-compatible features, and `PATCH` for compatible fixes, visual refinements, documentation, and maintenance. Reset lower numbers to zero when bumping a higher number.
+- Include the version bump in the same commit as the work it describes. Do not create a version-only commit or tag unless Diane asks for one.
+- A user-requested version takes precedence. Do not invent a version number for repositories that do not define one.
+
 ## Shared Preferences
 
 - Use high reasoning effort when the agent supports an effort setting.
