@@ -8,39 +8,24 @@ These instructions apply to any coding agent working on this repository. The set
 - Use Diane's Git identity for commits and other Git operations. Never use an agent or service account as the author.
 - Before pushing, confirm that the remote and configured user correspond to diaaney.
 
-## Conventional Commits with Emoji
+## Conventional Commits
 
 All commits must follow the format:
 
 ```
-<emoji> <type>: <short description>
+<type>(<scope>): <short description>
 ```
 
-Commit messages must always be written in **English** and in **all lowercase**.
+Use a lowercase type and a short lowercase scope that names the part of the project being changed. Write the description in English and lowercase. Do not use emojis in commit messages.
 
-### Type and emoji table
-
-| Type       | Emoji | When to use                                   |
-|------------|-------|-----------------------------------------------|
-| `feat`     | 🎉    | New feature                                   |
-| `fix`      | 🐛    | Bug fix                                       |
-| `docs`     | 📚    | Documentation changes                         |
-| `style`    | 💄    | Formatting, whitespace, semicolons (no logic) |
-| `refactor` | ♻️    | Refactor without new feature or bug fix       |
-| `test`     | 🧪    | Add or fix tests                              |
-| `chore`    | 🔧    | Maintenance tasks, configs, deps              |
-| `perf`     | ⚡    | Performance improvements                      |
-| `ci`       | 🤖    | CI/CD changes                                 |
-| `revert`   | ⏪    | Revert a previous commit                      |
+Common types: `feat` for compatible features, `fix` for bug fixes, `docs` for documentation, `style` for formatting or visual refinements, `refactor` for internal code changes, `test` for tests, `chore` for maintenance, `perf` for performance, `ci` for automation, and `revert` for reversions.
 
 ### Examples
 
 ```
-🎉 feat: generator stream
-🐛 fix: token expiration not handled
-📚 docs: update readme with setup instructions
-♻️ refactor: extract response handler
-🧪 test: add unit tests for user service
+feat(feed): show recent updates
+fix(auth): handle expired tokens
+docs(readme): explain local setup
 ```
 
 ## General Git Rules
